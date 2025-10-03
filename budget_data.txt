@@ -1,0 +1,12 @@
+300
+3. Local Government:0
+5. Electricity and Fuel:0
+7. Defense:300
+2. Agriculture:0
+6. Health:0
+1. Education and Technology:0
+4. Rural Development:0
+10. Social Safety:0
+8. Public Administration:400
+9. Transportation and Communications:0
+11. Upcoming Mega Project:0
